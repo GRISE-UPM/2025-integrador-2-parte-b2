@@ -1,0 +1,6 @@
+/Users/miguelrodriguezmbp/2025-integrador-2-parte-b2/src/main/java/es/upm/grise/profundizacion/exceptions/EmptyBytesArrayException.java
+/Users/miguelrodriguezmbp/2025-integrador-2-parte-b2/src/main/java/es/upm/grise/profundizacion/exceptions/InvalidContentException.java
+/Users/miguelrodriguezmbp/2025-integrador-2-parte-b2/src/main/java/es/upm/grise/profundizacion/exceptions/WrongFileTypeException.java
+/Users/miguelrodriguezmbp/2025-integrador-2-parte-b2/src/main/java/es/upm/grise/profundizacion/file/File.java
+/Users/miguelrodriguezmbp/2025-integrador-2-parte-b2/src/main/java/es/upm/grise/profundizacion/file/FileType.java
+/Users/miguelrodriguezmbp/2025-integrador-2-parte-b2/src/main/java/es/upm/grise/profundizacion/file/FileUtils.java
